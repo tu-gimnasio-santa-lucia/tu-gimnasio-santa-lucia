@@ -1,5 +1,10 @@
 # Historial de cambios
 
+## 2026-11-29 - Instrucciones unificadas (sin cambios en el sitio)
+
+- AGENTS.md pasa a ser la única fuente de las reglas compartidas: inicio sin perder cambios sin commit, respaldo, mapa, preservación de clases/IDs/atributos, separación HTML/CSS/JS, verificación proporcional y matriz visual, Git, publicación y cierre. .claude/CLAUDE.md queda con lo propio de Claude Code (nube, skills y créditos) y deja de repetirlas. Ninguna regla se debilita. Encargo TG-WEB-20261129-01.
+- No cambian src/, datos, recursos, scripts, pruebas ni el build publicado.
+
 ## 2026-11-11 - Reglas y skills de Claude Code versionadas (sin cambios en el sitio)
 
 - Nuevo .claude/CLAUDE.md: importa AGENTS.md y agrega cómo trabajar con Claude Code, también en sesiones en la nube: preservación de clases, IDs y atributos, separación HTML/CSS/JS, verificación y Git. Sin configuración de ninguna PC.
